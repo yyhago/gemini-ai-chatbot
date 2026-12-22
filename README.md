@@ -2,6 +2,8 @@
 
 Chatbot Inteligente com IA Generativa, uma base de um sistema de conversação utilizando a API do Gemini para interações textuais em tempo real via Streamlit
 
+> **Status:** projeto de estudo concluído em 2025, mantido aqui como registro do meu aprendizado. Ele não recebe mais manutenção, então versões de bibliotecas e modelos de IA podem ter mudado desde então.
+
 ## Projeto:
 ![Pagina Inicial](./assets/image.png)
 
@@ -20,8 +22,8 @@ Chatbot Inteligente com IA Generativa, uma base de um sistema de conversação u
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/yyhago/gemini-chatbot.git
-cd gemini-chatbot
+git clone https://github.com/yyhago/gemini-ai-chatbot.git
+cd gemini-ai-chatbot
 ```
 
 2. Crie e ative um ambiente virtual:
@@ -53,7 +55,7 @@ No navegador, digite sua mensagem e interaja com a IA!
 ## Estrutura do Projeto
 
 ```
-gemini-chatbot/
+gemini-ai-chatbot/
 ├── src/
 │   ├── main.py            # Interface principal (Streamlit)
 │   └── chatbot.py         # Integração com a API Gemini
