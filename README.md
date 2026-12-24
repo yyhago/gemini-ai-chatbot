@@ -5,11 +5,11 @@ Chatbot Inteligente com IA Generativa, uma base de um sistema de conversação u
 > **Status:** projeto de estudo concluído em 2025, mantido aqui como registro do meu aprendizado. Ele não recebe mais manutenção, então versões de bibliotecas e modelos de IA podem ter mudado desde então.
 
 ## Projeto:
-![Pagina Inicial](./assets/image.png)
+![Página inicial](./assets/image.png)
 
 ## Funcionalidades
 
-* Suporte a múltiplos modelos Gemini (Flash, Pro), basta apenas alterar métodos.
+* Suporte a múltiplos modelos Gemini (Flash, Pro), bastando trocar o nome do modelo no código
 * Geração de respostas contextuais e criativas
 
 ## Pré-requisitos

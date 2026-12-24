@@ -73,7 +73,7 @@ class GeminiChat:
             
         except Exception as e:
             logger.error(f"Erro ao gerar resposta: {str(e)}")
-            return f"⚠️ Ocorreu um erro: {str(e)}"
+            return f"Ocorreu um erro: {str(e)}"
 
 # Instância global do chatbot
 chatbot = GeminiChat()

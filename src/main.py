@@ -3,8 +3,7 @@ from chatbot import gerar_resposta
 
 # Configuração da página
 st.set_page_config(
-    page_title="✨ Gemini Chatbot Pro",
-    page_icon="🤖",
+    page_title="Gemini Chatbot Pro",
     layout="centered",
     initial_sidebar_state="collapsed"
 )
@@ -66,7 +65,7 @@ st.markdown("""
 # Header
 st.markdown("""
 <div class='header'>
-    <h1 style='margin:0;'>✨ Gemini Chatbot Pro</h1>
+    <h1 style='margin:0;'>Gemini Chatbot Pro</h1>
     <p style='margin:0; opacity:0.9;'>Converse com a IA avançada do Google</p>
 </div>
 """, unsafe_allow_html=True)
@@ -88,14 +87,14 @@ with st.container():
             if autor == "Usuário":
                 st.markdown(f"""
                 <div class="user-message">
-                    <div style="font-weight:600; color:#1e40af;">👤 Você</div>
+                    <div style="font-weight:600; color:#1e40af;">Você</div>
                     <div>{msg}</div>
                 </div>
                 """, unsafe_allow_html=True)
             else:
                 st.markdown(f"""
                 <div class="bot-message">
-                    <div style="font-weight:600; color:#065f46;">🤖 Gemini</div>
+                    <div style="font-weight:600; color:#065f46;">Gemini</div>
                     <div>{msg}</div>
                 </div>
                 """, unsafe_allow_html=True)
@@ -114,7 +113,7 @@ with st.form("chat_form"):
     col1, col2, col3 = st.columns([1,6,1])
     with col2:
         submitted = st.form_submit_button(
-            "Enviar ➤",
+            "Enviar",
             use_container_width=True,
             type="primary"
         )
@@ -123,7 +122,7 @@ with st.form("chat_form"):
 if submitted and user_input.strip():
     st.session_state.mensagens.append(("Usuário", user_input))
     
-    with st.spinner("🤖 Gemini está pensando..."):
+    with st.spinner("Gemini está pensando..."):
         resposta = gerar_resposta(user_input)
         st.session_state.mensagens.append(("Gemini", resposta))
     
